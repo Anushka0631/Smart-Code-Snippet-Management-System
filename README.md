@@ -1,4 +1,4 @@
-# SnipVault 🗄️
+# SMART CODE SNOPPET MANAGEMENT SYSTEM🗄️
 A Flask-based code snippet manager with bcrypt authentication and inverted index search.
 
 ## Live Demo
